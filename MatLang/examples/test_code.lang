@@ -1,0 +1,11 @@
+// Variable Declaration
+dec limit = 10;
+dec n = 1;
+
+// Loop until 'n == limit' becomes true
+until (n == limit) {
+    display n;
+    n = n + 1;
+}
+
+display 999;
